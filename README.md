@@ -76,15 +76,17 @@
 
 ---
 
-## ⚓ Official Marine & Boats Licensing (v1.0.46 — Monthly, Yearly & Credits ONLY)
+---
 
-> **Marine Licensing Policy:** **DaVinci Deluxe Cloud Edition · Marine** is available strictly as **Monthly**, **Yearly**, and **Tuning Credits** *(no 24-hour pass for Marine)*. All plans include **up to 3 devices free** (`1 PC Win/Mac/Linux + 1 Android + 1 iOS · 1 active session at a time`; slot swap `€50`).  
-> **Live Marine Coverage:** **32 marine brands · 247+ marine ECUs · 38,251+ verified marine solutions** ([davincideluxe.fr/boats](https://www.davincideluxe.fr/boats)).
+## ⚓ Official Marine & Boats Licensing (v1.0.46 — Monthly, Yearly & Credits ONLY · No 24h Pass)
+
+> **Marine Licensing Policy:** **DaVinci Deluxe Cloud Edition · Marine** is available strictly as **Monthly**, **Yearly**, and **Marine Credits** *(NO 24-hour pass for Marine)*. All plans include **up to 3 devices free** (`1 PC Win/Mac/Linux + 1 Android + 1 iOS · 1 active session at a time`; device slot swap `€75`).  
+> **Live Marine Engine:** **38,251 live marine solutions · 32 brands · 247 ECUs · 67,235 DTCs** ([davincideluxe.fr/boats](https://www.davincideluxe.fr/boats)).
 
 | Plan / Credit Pack | Price (EUR) | Details |
 | :--- | :--- | :--- |
-| **Seasonal Monthly Pro** | **€219 / month** | **15 marine ECU files / day** (0 credits for Marine EGR, IMO Tier III SCR/AdBlue, NOx, O2/Lambda, Guardian & DTC Off) + **+2 free Tuning Credits / month** · 3 devices |
-| **Annual Shipyard License** | **€1,890 / year** | **25 marine ECU files / day** (0 credits for emissions/DTC) + **+10 Tuning Credits / year** (2 months free vs monthly) · Priority 24/7 marine engineering support · 3 devices |
-| **Marine Tuning Credits** *(non-expiring)* | **1 = €20 · 5 = €90 · 10 = €170 · 20 = €300** | Stage 1/2 Marine Torque, Hole-Shot, Eco Cruise, WOT RPM & GPS Speed Limiter, PWC Supercharger Tunes (active plan required) |
+| **Seasonal Monthly Pro** | **€219 / month** | **15 marine files / day** (0 credits for emissions/DTC) + **+2 free Marine Credits / month** · 3 devices included |
+| **Annual Shipyard License** | **€1,890 / year** | **25 marine files / day** (0 credits for emissions/DTC) + **+10 free Marine Credits** · 24/7 VIP support · 3 devices included |
+| **Marine Credits** *(never expire)* | **1 = €39 · 5 = €175 · 10 = €320 · 20 = €580** | Stage 1/2 Marine Torque, Hole-Shot, Eco Cruise, WOT RPM & GPS Speed Limiter, PWC Supercharger Tunes (active plan required) |
 
 *Operated by **TechLT** (California, USA) · 100% Virgin Original Full Reads Only · All Sales Are Final · 24/7 Engineering Support (10–40 min custom calibration delivery).*

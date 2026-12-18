@@ -14,7 +14,7 @@
 - **Marine Emissions & Limp-Mode Prevention:** **Marine EGR Off, Marine DPF Off, Marine SCR / AdBlue / DEF Derate Off, O2/Catalyst Off & Multi-DTC Off** for offshore reliability where an unexpected emissions derate at sea is critical.
 - **Automatic Marine Checksum & Signature Verification:** Built-in checksums for Bosch (EDC7, EDC17, ME17, MED17, MG1, MD1, EMS2), Motorola/Mercury PCM09/PCM112/PCM555, Mitsubishi Marine, Keihin SH7058/SH72543, Denso, Cummins CM850–CM2350, CAT ADEM III/IV & MTU ADEC.
 
-## 🚤 Supported Marine Propulsion Brands & ECUs (30+ Manufacturers)
+## 🚤 Supported Marine Propulsion Brands & ECUs (32 Marine Brands · 247+ ECUs)
 
 | Marine Manufacturer | Propulsion Segment | Supported Marine ECU Families & Engines |
 | :--- | :--- | :--- |
@@ -73,3 +73,18 @@
 - 🧮 **Checksum Correction Tool:** **[davincideluxe.fr/checksum-tool](https://www.davincideluxe.fr/checksum-tool)** · **DTC Code Dictionary:** **[davincideluxe.fr/dtc](https://www.davincideluxe.fr/dtc)** · **ECU Identifier:** **[davincideluxe.fr/ecu-identifier](https://www.davincideluxe.fr/ecu-identifier)**
 - 🔧 **WinOLS Advanced Custom Tuning:** **[davincideluxe.fr/advanced-tuning-winols](https://www.davincideluxe.fr/advanced-tuning-winols)** · **Official Verification:** **[davincideluxe.fr/official](https://www.davincideluxe.fr/official)**
 - 📘 **GitHub Pages Multilingual Hub:** **[davincideluxe.github.io](https://davincideluxe.github.io)** ([ES](https://davincideluxe.github.io/es.html) · [FR](https://davincideluxe.github.io/fr.html) · [DE](https://davincideluxe.github.io/de.html) · [IT](https://davincideluxe.github.io/it.html))
+
+---
+
+## ⚓ Official Marine & Boats Licensing (v1.0.46 — Monthly, Yearly & Credits ONLY)
+
+> **Marine Licensing Policy:** **DaVinci Deluxe Cloud Edition · Marine** is available strictly as **Monthly**, **Yearly**, and **Tuning Credits** *(no 24-hour pass for Marine)*. All plans include **up to 3 devices free** (`1 PC Win/Mac/Linux + 1 Android + 1 iOS · 1 active session at a time`; slot swap `€50`).  
+> **Live Marine Coverage:** **32 marine brands · 247+ marine ECUs · 38,251+ verified marine solutions** ([davincideluxe.fr/boats](https://www.davincideluxe.fr/boats)).
+
+| Plan / Credit Pack | Price (EUR) | Details |
+| :--- | :--- | :--- |
+| **Seasonal Monthly Pro** | **€219 / month** | **15 marine ECU files / day** (0 credits for Marine EGR, IMO Tier III SCR/AdBlue, NOx, O2/Lambda, Guardian & DTC Off) + **+2 free Tuning Credits / month** · 3 devices |
+| **Annual Shipyard License** | **€1,890 / year** | **25 marine ECU files / day** (0 credits for emissions/DTC) + **+10 Tuning Credits / year** (2 months free vs monthly) · Priority 24/7 marine engineering support · 3 devices |
+| **Marine Tuning Credits** *(non-expiring)* | **1 = €20 · 5 = €90 · 10 = €170 · 20 = €300** | Stage 1/2 Marine Torque, Hole-Shot, Eco Cruise, WOT RPM & GPS Speed Limiter, PWC Supercharger Tunes (active plan required) |
+
+*Operated by **TechLT** (California, USA) · 100% Virgin Original Full Reads Only · All Sales Are Final · 24/7 Engineering Support (10–40 min custom calibration delivery).*
